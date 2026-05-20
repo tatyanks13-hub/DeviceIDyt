@@ -7,7 +7,7 @@ from aiogram.utils.keyboard import InlineKeyboardBuilder
 from aiogram.enums import ParseMode
 
 # --- НАСТРОЙКИ ---
-TOKEN = "8652706413:AAH6wU17bvZv-eLa3WhZC3I2Z6Ncuf2leCs"
+TOKEN = ""
 logging.basicConfig(level=logging.INFO)
 
 # --- КЭШ В ПАМЯТИ (ДЛЯ МАКСИМАЛЬНОЙ СКОРОСТИ) ---
